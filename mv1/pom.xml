@@ -46,6 +46,11 @@
       <scope>test</scope>
     </dependency>
     <dependency>
+      <groupId>com.googlecode.json-simple</groupId>
+      <artifactId>json-simple</artifactId>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
     	<groupId>1</groupId>
     	<artifactId>d2</artifactId>
     	<version>0.0.1-SNAPSHOT</version>
